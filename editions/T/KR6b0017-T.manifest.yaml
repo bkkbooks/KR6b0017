@@ -1,0 +1,98 @@
+canonical_identifier: bkk:krp/KR6b0017/T/v1
+canonical_location: https://kanripo.org/bkk/KR6b0017/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 頂生王因緣經
+  identifiers:
+    krp: KR6b0017
+    cbeta: T03n0165
+    cbeta_old_id: T03n0165
+    authorityid: CA0000773
+    json_key: T0165
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T03/T03n0165.xml
+    old_id: T03n0165
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6b0017_000-T.yaml, hash: 'sha256:99c8f194a24f399b9748b737bc0ebc91783156a288204e432e769a8d45134cd0'}
+  - {seq: 1, filename: KR6b0017_001-T.yaml, hash: 'sha256:7c47429437a48bb18b4baf0a129295041e84cc027bfb8d909cb776076800fe20'}
+  - {seq: 2, filename: KR6b0017_002-T.yaml, hash: 'sha256:1632e7c936e38d59513836d7d758e62116a3a745b62db38d8e5e5eaa9516ab6b'}
+  - {seq: 3, filename: KR6b0017_003-T.yaml, hash: 'sha256:ef7a037c4597c1db483dbaadd9ec5973f0213cc860c7813a42b4996cdb1eaa4c'}
+  - {seq: 4, filename: KR6b0017_004-T.yaml, hash: 'sha256:74c9c932adde0bd19fc92170b69d2ac5a984e9ca646e346c4fd9d74f818d3dc0'}
+  - {seq: 5, filename: KR6b0017_005-T.yaml, hash: 'sha256:9d2c1aeaf626604f8936baf4adb125fdcd4f08e5477c6f6e2fe827494a0c6210'}
+  - {seq: 6, filename: KR6b0017_006-T.yaml, hash: 'sha256:418821a82bf3823ad293d699b12fa2b913b32b0534cab5b0f5a8ca8fca527495'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6b0017_000-T.markers.yaml, hash: 'sha256:c6cf0063f4b0429c4e90702700a1462672b527f93a98cbcecf5068ac64da7598'}
+  - {seq: 1, role: markers, filename: assets/KR6b0017_001-T.markers.yaml, hash: 'sha256:cd4a7266186da771e8a8c29b2db065fe71166c563b70fbb178b80e3246170e7f'}
+  - {seq: 2, role: markers, filename: assets/KR6b0017_002-T.markers.yaml, hash: 'sha256:1d378cd7b9118b7872c266e4cd72985e187daac71fbf76dfbfe0d802de139d5d'}
+  - {seq: 3, role: markers, filename: assets/KR6b0017_003-T.markers.yaml, hash: 'sha256:d675609d46ad06ebd1b199df136cb5947d2073c58f48c5c3d3884c85d63cae25'}
+  - {seq: 4, role: markers, filename: assets/KR6b0017_004-T.markers.yaml, hash: 'sha256:2c0f9e2a281acc4a256d51a9e8ee315d2746cb51ccf7fd776ce635b397b25cb1'}
+  - {seq: 5, role: markers, filename: assets/KR6b0017_005-T.markers.yaml, hash: 'sha256:388e2b5f0ca30487d3d880dcf04d728715961180aba09fea43eb9065ebedf1e9'}
+  - {seq: 6, role: markers, filename: assets/KR6b0017_006-T.markers.yaml, hash: 'sha256:b135eead47d0aed81bd64aaa11f2524518f3f5cdb74982d853727bd9ed835c89'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6b0017_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 3430
+  label: 佛說頂生王因緣經卷第一
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6b0017_T_002-juan-start
+    span:
+    - body
+    - 0
+    - 3470
+  label: 佛說頂生王因緣經卷第二
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6b0017_T_003-juan-start
+    span:
+    - body
+    - 0
+    - 3346
+  label: 佛說頂生王因緣經卷第三
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6b0017_T_004-juan-start
+    span:
+    - body
+    - 0
+    - 2618
+  label: 佛說頂生王因緣經卷第四
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6b0017_T_005-juan-start
+    span:
+    - body
+    - 0
+    - 2705
+  label: 佛說頂生王因緣經卷第五
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6b0017_T_006-juan-start
+    span:
+    - body
+    - 0
+    - 2800
+  label: 佛說頂生王因緣經卷第六
+  type: juan
+  level: 1
+hash: sha256:28c2aa58fbee404f55068eaab550ba8c02e0bc8830b34f81998da0a6c97e8d28

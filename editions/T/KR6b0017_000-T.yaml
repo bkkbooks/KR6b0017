@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6b0017/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 頂生王因緣經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T03/T03n0165.xml
+    old_id: T03n0165
+hash: sha256:99c8f194a24f399b9748b737bc0ebc91783156a288204e432e769a8d45134cd0
