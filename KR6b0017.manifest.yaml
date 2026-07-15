@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6b0017/v1
 canonical_location: https://kanripo.org/bkk/KR6b0017/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 頂生王因緣經
   identifiers:
@@ -28,20 +28,20 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6b0017_000.yaml, hash: 'sha256:99c8f194a24f399b9748b737bc0ebc91783156a288204e432e769a8d45134cd0'}
-  - {seq: 1, filename: KR6b0017_001.yaml, hash: 'sha256:7c47429437a48bb18b4baf0a129295041e84cc027bfb8d909cb776076800fe20'}
-  - {seq: 2, filename: KR6b0017_002.yaml, hash: 'sha256:1632e7c936e38d59513836d7d758e62116a3a745b62db38d8e5e5eaa9516ab6b'}
-  - {seq: 3, filename: KR6b0017_003.yaml, hash: 'sha256:ef7a037c4597c1db483dbaadd9ec5973f0213cc860c7813a42b4996cdb1eaa4c'}
-  - {seq: 4, filename: KR6b0017_004.yaml, hash: 'sha256:74c9c932adde0bd19fc92170b69d2ac5a984e9ca646e346c4fd9d74f818d3dc0'}
-  - {seq: 5, filename: KR6b0017_005.yaml, hash: 'sha256:9d2c1aeaf626604f8936baf4adb125fdcd4f08e5477c6f6e2fe827494a0c6210'}
-  - {seq: 6, filename: KR6b0017_006.yaml, hash: 'sha256:418821a82bf3823ad293d699b12fa2b913b32b0534cab5b0f5a8ca8fca527495'}
+  - {seq: 1, filename: KR6b0017_001.yaml, hash: 'sha256:e91b8ebb7549057f352ca4e026d082921639b0eab904f66c6202f12596c895b1'}
+  - {seq: 2, filename: KR6b0017_002.yaml, hash: 'sha256:d37cf45bb152d301a6ed58f7ea267dc43b3863be6a8fde269ac8b5ffefa3ac79'}
+  - {seq: 3, filename: KR6b0017_003.yaml, hash: 'sha256:a8ed52dda71f38cb7305420a163bdfbbd58969a7db51152fd70063f29ec3cb48'}
+  - {seq: 4, filename: KR6b0017_004.yaml, hash: 'sha256:653bb8dffb86ff708995eda3c19468e3dd12fa7fca386a90cd3057488383cb41'}
+  - {seq: 5, filename: KR6b0017_005.yaml, hash: 'sha256:6fb5b7e13db9e58e5dfee634f7dda760c6d0d4c25542426e7b61cb4d26059c8d'}
+  - {seq: 6, filename: KR6b0017_006.yaml, hash: 'sha256:42803463060fcd393d72800a7d45a049dd444c71fecc26c83b32c88eeabeb3e9'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6b0017_000.markers.yaml, hash: 'sha256:db4612da1d69c9caa6408652a4ad8af2c0bcb9b541ca33d55ebfb3044ac6d138'}
-  - {seq: 1, role: markers, filename: assets/KR6b0017_001.markers.yaml, hash: 'sha256:362b16f88fd0ca6ddb0a39d92a7388c2e7f3a04a04576940e88dab711fe13cf6'}
-  - {seq: 2, role: markers, filename: assets/KR6b0017_002.markers.yaml, hash: 'sha256:92c12d38ac33c828b3b23e8c4a52f94cef4360b3cb04a729363504b026b6fb4e'}
-  - {seq: 3, role: markers, filename: assets/KR6b0017_003.markers.yaml, hash: 'sha256:ccc4b48bf1a3828dcb134faf1c90c929faedaa0148a71baa8b3176e497ddd1e7'}
-  - {seq: 4, role: markers, filename: assets/KR6b0017_004.markers.yaml, hash: 'sha256:8624b5b22e3780e6ff3bb8838d0411675e6f8785ab4c3b9453a4cf4402fb5b72'}
-  - {seq: 5, role: markers, filename: assets/KR6b0017_005.markers.yaml, hash: 'sha256:485c0b4607273d75f627825eb4fe9698682b38fb87437c95ce1a230357eacefb'}
-  - {seq: 6, role: markers, filename: assets/KR6b0017_006.markers.yaml, hash: 'sha256:90ae5712900e62c23633f4990ae39d6d1c1d12128f5331a209bae461a2812a28'}
+  - {seq: 1, role: markers, filename: assets/KR6b0017_001.markers.yaml, hash: 'sha256:8c371b9095018d274d8cd2cad78d19358108b8e5367d36a0dfc17d3546e61a9b'}
+  - {seq: 2, role: markers, filename: assets/KR6b0017_002.markers.yaml, hash: 'sha256:3ff663c5d6596efaa85aba808179b92e4c0cc96cf0fba5fd3ba81ce571813bbd'}
+  - {seq: 3, role: markers, filename: assets/KR6b0017_003.markers.yaml, hash: 'sha256:bdf702080b25f1e8b619c438792f2eebc47fbae267007530cea66b1bdf51b5e4'}
+  - {seq: 4, role: markers, filename: assets/KR6b0017_004.markers.yaml, hash: 'sha256:4c9382bf0b0e6b259c929cf9fece03ce9763ec971a6a2095daf68f0edbee51bf'}
+  - {seq: 5, role: markers, filename: assets/KR6b0017_005.markers.yaml, hash: 'sha256:d902c470640479498d3155e15b12a57bdafba6513fa7a1cf002eb086740c016c'}
+  - {seq: 6, role: markers, filename: assets/KR6b0017_006.markers.yaml, hash: 'sha256:18225532040ee2d5ad709c7eaed55b48ac4db246a2e7f57281d4c0de7f912ccc'}
 table_of_contents:
 - ref:
     seq: 1
@@ -103,4 +103,7 @@ table_of_contents:
   label: 佛說頂生王因緣經卷第六
   type: juan
   level: 1
-hash: sha256:8b4019ba0b54f835418f68aac1ab995be9c66b89b3a3986116d4445f9b557ba5
+hash: sha256:bfbd9b0dcfc2e7f63ed2fc18762f70c3e65f393f62f7da249886dfff11b461ff
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
