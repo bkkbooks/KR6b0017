@@ -27,7 +27,7 @@ assets:
   - {seq: 5, filename: KR6b0017_005-T.yaml, hash: 'sha256:9d2c1aeaf626604f8936baf4adb125fdcd4f08e5477c6f6e2fe827494a0c6210'}
   - {seq: 6, filename: KR6b0017_006-T.yaml, hash: 'sha256:418821a82bf3823ad293d699b12fa2b913b32b0534cab5b0f5a8ca8fca527495'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6b0017_000-T.markers.yaml, hash: 'sha256:c6cf0063f4b0429c4e90702700a1462672b527f93a98cbcecf5068ac64da7598'}
+  - {seq: 0, role: markers, filename: assets/KR6b0017_000-T.markers.yaml, hash: 'sha256:4e36e258ff8f5697535f474b5bd6bfac02ffbd07bbb195b2e2fd5eaea39140b4'}
   - {seq: 1, role: markers, filename: assets/KR6b0017_001-T.markers.yaml, hash: 'sha256:cd4a7266186da771e8a8c29b2db065fe71166c563b70fbb178b80e3246170e7f'}
   - {seq: 2, role: markers, filename: assets/KR6b0017_002-T.markers.yaml, hash: 'sha256:1d378cd7b9118b7872c266e4cd72985e187daac71fbf76dfbfe0d802de139d5d'}
   - {seq: 3, role: markers, filename: assets/KR6b0017_003-T.markers.yaml, hash: 'sha256:d675609d46ad06ebd1b199df136cb5947d2073c58f48c5c3d3884c85d63cae25'}
@@ -95,4 +95,4 @@ table_of_contents:
   label: 佛說頂生王因緣經卷第六
   type: juan
   level: 1
-hash: sha256:28c2aa58fbee404f55068eaab550ba8c02e0bc8830b34f81998da0a6c97e8d28
+hash: sha256:13cf9eb8f7db1ad613feef243e56fdf0d98dcaf57367ef9c4c3153aefdcfe66f
